@@ -1,0 +1,376 @@
+program1  
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIET</title>
+    <style>
+        .moving-text {
+            font-size: 24px;
+            font-weight: bold;
+            white-space: nowrap;
+            animation: move 8s linear infinite;
+        }
+        @keyframes move {
+            from { transform: translateX(100%); }
+            to { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="moving-text">Shridevi Institute of Engineering and Technology</div>
+
+<h1>Departments</h1>
+<h2>Computer Science & Engineering</h2>
+<h3>Information Science & Engineering</h3>
+<h4>Artificial Intelligence & Data Science</h4>
+<h5>Electrical Engineering</h5>
+<h6>Mechanical Engineering</h6>
+
+<blockquote>
+<p>
+The CSE Department was established in 2002 with an initial intake of 60 students, now increased to 180. It offers B.E., M.Tech., and Ph.D. programs in Computer Science and Engineering.
+</p>
+</blockquote>
+
+<hr>
+
+<pre>
+This is preformatted text.
+Whitespace is preserved.
+</pre>
+
+<p><b>Computer Science</b></p>
+<p><i>Computer Science</i></p>
+<p><u>Computer Science</u></p>
+<p><sub>Computer Science</sub></p>
+<p><sup>Computer Science</sup></p>
+
+</body>
+</html> 
+
+program 2
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Time Table</title>
+    <style>
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+        th,td{
+            border:1px solid rgb(242, 13, 13);
+            padding:8px;
+            text-align:center;
+        }
+        th{background:rgb(249, 247, 247);}
+    </style>
+</head>
+<body>
+
+<h2>Class Time Table</h2>
+
+<table>
+    <tr>
+        <th rowspan="2">Time</th>
+        <th colspan="6">Days of the Week</th>
+    </tr>
+    <tr>
+        <th>Monday</th>
+        <th>Tuesday</th>
+        <th>Wednesday</th>
+        <th>Thursday</th>
+        <th>Friday</th>
+        <th>Saturday</th>
+    </tr>
+
+    <tr>
+        <td>9-10 AM</td>
+        <td>Math</td>
+        <td>Physics Lab</td>
+        <td>Computer Science</td>
+        <td>Free</td>
+        <td>Free</td>
+        <td>Free</td>
+    </tr>
+
+    <tr>
+        <td>10-11 AM</td>
+        <td>English</td>
+        <td>Chemistry Lab</td>
+        <td>Biology</td>
+        <td>History</td>
+        <td>Free</td>
+        <td>Free</td>
+    </tr>
+
+    <tr>
+        <td>11-12 PM</td>
+        <td>Math Lab</td>
+        <td>Elective 1</td>
+        <td>Physics Lab</td>
+        <td>Philosophy</td>
+        <td>Elective 2</td>
+        <td>Free</td>
+    </tr>
+
+    <tr>
+        <td>12-1 PM</td>
+        <td colspan="6">Lunch</td>
+    </tr>
+
+    <tr>
+        <td>1-2 PM</td>
+        <td>Sociology</td>
+        <td>Geography</td>
+        <td>Chemistry Lab</td>
+        <td>CS Lab</td>
+        <td>Elective 3</td>
+        <td>Free</td>
+    </tr>
+
+    <tr>
+        <td colspan="7">This timetable is subject to change.</td>
+    </tr>
+</table>
+
+</body>
+</html>
+
+program 3
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Example</title>
+</head>
+<body>
+
+<h2>H2 Heading</h2>
+<h3>H3 Heading</h3>
+<hr>
+
+<p>Paragraph showing basic text styling.</p>
+
+<div>
+<p>Paragraph inside div.</p>
+<span>Styled span</span><br>
+<time>2024-08-23</time><br>
+<img src="https://via.placeholder.com/300" alt="Image">
+</div>
+
+<a href="https://www.example.com">Example Link</a>
+
+</body>
+</html>
+
+program 4
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form>
+First Name: <input type="text" required><br><br>
+Last Name: <input type="text" required><br><br>
+Email: <input type="email" required><br><br>
+Password: <input type="password" required><br><br>
+
+Gender:
+<select>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select><br><br>
+
+DOB: <input type="date"><br><br>
+Subscribe: <input type="checkbox"><br><br>
+
+Comments:<br>
+<textarea rows="3"></textarea><br><br>
+
+<input type="submit">
+<input type="reset">
+</form>
+
+</body>
+</html>
+
+program 5
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Daily News</title>
+</head>
+<body>
+
+<header>
+<h1>Daily News</h1>
+<nav>
+<a href="#">Home</a> |
+<a href="#">World</a> |
+<a href="#">Sports</a>
+</nav>
+</header>
+
+<main>
+<section>
+<article>
+<h2>Breaking News</h2>
+<img src="breaking-news.jpg" width="300" alt="News">
+<p>Breaking news update content here.</p>
+</article>
+
+<article>
+<h2>Local Updates</h2>
+<p>Local news content here.</p>
+</article>
+</section>
+
+<aside>
+<h3>Featured</h3>
+<ul>
+<li>Article 1</li>
+<li>Article 2</li>
+<li>Article 3</li>
+</ul>
+</aside>
+
+<section>
+<h2>Statistics</h2>
+<table border="1">
+<tr><th>Category</th><th>Value</th></tr>
+<tr><td>Category 1</td><td>100</td></tr>
+<tr><td>Category 2</td><td>200</td></tr>
+</table>
+</section>
+</main>
+
+<footer>
+<p>© 2024 Daily News</p>
+</footer>
+
+</body>
+</html>
+
+program 6
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculator</title>
+<style>
+body{text-align:center;font-family:Arial;}
+input,button{margin:5px;padding:8px;}
+</style>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+<input type="number" id="n1" placeholder="First Number"><br>
+<input type="number" id="n2" placeholder="Second Number"><br>
+
+<button onclick="calc('+')">+</button>
+<button onclick="calc('-')">-</button>
+<button onclick="calc('*')">*</button>
+<button onclick="calc('/')">/</button>
+<button onclick="calc('%')">%</button>
+<button onclick="calc('pow')">Power</button>
+<button onclick="calc('sqrt')">√</button>
+<button onclick="calc('sq')">Square</button>
+
+<h3 id="ans"></h3>
+
+<script>
+function calc(op){
+let a=+n1.value,b=+n2.value,r;
+switch(op){
+case '+':r=a+b;break;
+case '-':r=a-b;break;
+case '*':r=a*b;break;
+case '/':r=a/b;break;
+case '%':r=a%b;break;
+case 'pow':r=a**b;break;
+case 'sqrt':r=Math.sqrt(a);break;
+case 'sq':r=a*a;
+}
+ans.innerHTML="Result: "+r;
+}
+</script>
+</body>
+</html>
+
+program 9
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Example</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>jQuery Example</h1>
+
+    <p id="paragraph">This is an existing paragraph.</p>
+
+    <ul id="list">
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+
+    <button id="appendContent">Append Content</button>
+
+    <div id="animatedDiv">
+        I will be animated!
+    </div>
+
+    <button id="animateDiv">Animate Div</button>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+program 10
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>AJAX Example</title>
+</head>
+<body>
+
+<h2>AJAX Example</h2>
+
+<p id="plainTextContent">Plain text here</p>
+<p id="jqueryTextContent">jQuery text here</p>
+<p id="jsonContent">JSON content here</p>
+
+<button id="loadPlainText">Plain Text</button>
+<button id="loadJQueryText">jQuery Text</button>
+<button id="loadJSON">JSON</button>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

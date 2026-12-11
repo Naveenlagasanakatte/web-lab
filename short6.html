@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculator</title>
+<style>
+
+</style>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+<input type="number" id="n1" placeholder="First Number"><br>
+<input type="number" id="n2" placeholder="Second Number"><br>
+
+<button onclick="calc('+')">+</button>
+<button onclick="calc('-')">-</button>
+<button onclick="calc('*')">*</button>
+<button onclick="calc('/')">/</button>
+<button onclick="calc('%')">%</button>
+<button onclick="calc('pow')">Power</button>
+<button onclick="calc('sqrt')">√</button>
+<button onclick="calc('sq')">Square</button>
+
+<h3 id="ans"></h3>
+
+<script>
+function calc(op){
+let a=+n1.value,b=+n2.value,r;
+switch(op){
+case '+':r=a+b;break;
+case '-':r=a-b;break;
+case '*':r=a*b;break;
+case '/':r=a/b;break;
+case '%':r=a%b;break;
+case 'pow':r=a**b;break;
+case 'sqrt':r=Math.sqrt(a);break;
+case 'sq':r=a*a;
+}
+ans.innerHTML="Result: "+r;
+}
+</script>
+</body>
+</html>
